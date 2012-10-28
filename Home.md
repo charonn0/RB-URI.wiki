@@ -5,9 +5,10 @@ URI instances may be converted to and from Strings as well as directly compared 
 Each Property of the URI class represents a member of the actual URI being parsed; they may be manipulated independently of one another and in any order.
 
 Assigning a string value to an instance of the URI class re-parses the entire URI using the assigned string. For example:
-`  Dim t As New URI("http://www.example.com?hello=world") 't is now "http://www.example.com?hello=world"
-  t = "https://www.example.net" 't is now "https://www.example.net"
-`
+
+     Dim t As New URI("http://www.example.com?hello=world") 't is now "http://www.example.com?hello=world"
+     t = "https://www.example.net" 't is now "https://www.example.net"
+
 
 Manipulating the properties individually, however, does not re-parse the URI:
 
