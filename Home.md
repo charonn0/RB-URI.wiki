@@ -14,8 +14,7 @@ Manipulating the properties individually, however, does not re-parse the URI:
 ```vb.net
 Dim t As New URI("http://www.example.net/foo/bar.bat?Frell=27#Main") //Create a URI  `
 t.FQDN = "www.example.com" 'Change the domain
-t.Fragment = "" 'Remove the fragment
 ReDim t.Arguments(-1)  'Remove arguments
 t.Protocol = "https" 'Change the protocol
-'t is now: "https://www.example.com/foo/bar.bat"
+'t is now: "https://www.example.com/foo/bar.bat#Main"
 ```
