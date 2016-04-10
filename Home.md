@@ -1,4 +1,4 @@
-The URI class is a [REALstudio](http://www.realsoftware.com/realstudio/) class for manipulating and handling [URI's](https://en.wikipedia.org/wiki/Uniform_resource_identifier)'s.
+This project implements a set of [REALstudio](http://www.realsoftware.com/realstudio/) object classes which together allow for easy manipulation of [URIs](https://en.wikipedia.org/wiki/Uniform_resource_identifier). Strictly speaking, only the UR**L** subset of the UR**I** specification is supported. Other subsets like UR**N**s are not supported.
 
 URI instances may be converted to and from Strings as well as directly compared to other URI instances for equivalence.
 
