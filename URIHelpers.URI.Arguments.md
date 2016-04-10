@@ -1,9 +1,9 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).Arguments
 
-##Method signature
+##Property declaration
 ```vbnet
- Function Arguments As URIHelpers.Arguments
+ Dim Arguments As URIHelpers.Arguments
 ```
 
 ##Remarks
-This method returns an instance of the [Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments) class which represents the URL's arguments.
+This instance of the [Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments) class represents the URL's arguments/query string.
