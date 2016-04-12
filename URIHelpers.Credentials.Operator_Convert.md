@@ -6,9 +6,9 @@
 ```
 
 ##Remarks
-Parses the passed string value as a URI and populates the instance's properties. Use this in lieu of the Class Constructor.
+Parses the passed string value as a username and password in URI authority format, and populates the instance's properties. Use this in lieu of the Class Constructor.
 
 ##Example
 ```vbnet
- Dim u As URI = "http://www.google.com/" ' construct a URI instance
+ Dim c As URIHelpers.Credentials = "user123:pass456" ' construct a Credentials instance
 ```
