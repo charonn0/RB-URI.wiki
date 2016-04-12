@@ -1,0 +1,9 @@
+#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).IsLiteralV6
+
+##Method Signature
+```vbnet
+ Protected Function IsLiteralV6(Hostname As String) As Boolean
+```
+
+##Remarks
+Returns `True` if the specified host name is actually an IPv6 address.
