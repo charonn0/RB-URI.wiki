@@ -1,4 +1,4 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).IndexOf
+#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).IndexOf
 
 ##Method Signature
 ```vbnet
