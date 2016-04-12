@@ -2,7 +2,7 @@
 
 ##Method Signature
 ```vbnet
- Sub AppendSubdomain(Index As Integer, SubName As String)
+ Sub InsertSubdomain(Index As Integer, SubName As String)
 ```
 
 ##Remarks
