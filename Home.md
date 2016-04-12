@@ -2,7 +2,7 @@ This project implements a set of [REALstudio](http://www.realsoftware.com/realst
 
 URI instances may be converted to and from Strings as well as directly compared to other URI instances for equivalence.
 
-Each Property of the URI class represents a member of the actual URI being parsed; they may be manipulated independently of one another and in any order.
+Each Property of the [URI class](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI) represents a member of the actual URI being parsed; they may be manipulated independently of one another and in any order.
 
 Assigning a string value to an instance of the URI class re-parses the entire URI using the assigned string. For example:
 ```vb.net
