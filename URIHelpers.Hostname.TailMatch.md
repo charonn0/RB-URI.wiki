@@ -6,4 +6,6 @@
 ```
 
 ##Remarks
-Returns `True` if `Self` and `OtherHost` end in the same subdomains. For example, `www.example.com` tail matches both `www.example.com`and `example.com`, but not `api.example.com`.
+Returns `True` if `Self` and `OtherHost` end in the same subdomains. 
+
+For example, `www.example.com` tail matches `www.example.com`and `api.www.example.com`, but not `api.example.com`.
