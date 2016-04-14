@@ -23,3 +23,5 @@ Contains all methods, properties, classes, etc. relating to URI parsing.
 * [IsLiteralV4](https://github.com/charonn0/RB-URI/wiki/URIHelpers.IsLiteralV4)
 * [IsLiteralV6](https://github.com/charonn0/RB-URI/wiki/URIHelpers.IsLiteralV6)
 * [SchemeToPort](https://github.com/charonn0/RB-URI/wiki/URIHelpers.SchemeToPort)
+* [URLEncode](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URLEncode)
+* [URLDecode](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URLDecode)
