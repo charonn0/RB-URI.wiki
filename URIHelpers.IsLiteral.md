@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Returns `True` if the specified host name is actually an IPv4 or IPv6 address. Pass the hostname _only_, not the complete URL.
+Returns `True` if the specified host name is probably an IP(version 4 or 6) address. Pass the hostname _only_, not the complete URL.
