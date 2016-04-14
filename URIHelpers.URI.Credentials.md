@@ -2,8 +2,8 @@
 
 ##Method signature
 ```vbnet
- Function Credentials As URIHelpers.Credentials
+ Dim Credentials As URIHelpers.Credentials
 ```
 
 ##Remarks
-This method returns an instance of the [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials) class which represents the URL's username and/or password.
+This property refers to an instance of the [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials) class, which represents the URL's username and/or password. 
