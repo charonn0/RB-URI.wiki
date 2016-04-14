@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-Encodes the data using percent encoding.
+Decodes the data using percent encoding.
