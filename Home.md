@@ -12,7 +12,7 @@ t = "https://www.example.net" 't is now "https://www.example.net"
 
 Manipulating the properties individually, however, does not re-parse the URI:
 ```vb.net
-Dim t As New = "http://www.example.net/foo/bar.bat?Frell=27#Main" 'Create a URI  
+Dim t As URI = "http://www.example.net/foo/bar.bat?Frell=27#Main" 'Create a URI  
 t.Host = "www.example.com" 'Change the domain
 ReDim t.Arguments(-1)  'Remove arguments
 t.Scheme = "https" 'Change the protocol
