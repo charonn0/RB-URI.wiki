@@ -9,12 +9,12 @@
 This class represents a URL.
 
 ##Methods
-* [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Credentials)
 * [Operator_Compare](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Operator_Convert)
 
 ##Properties
 * [Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Arguments)
+* [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Credentials)
 * [Fragment](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Fragment)
 * [Host](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Host)
 * [Password](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Password)
