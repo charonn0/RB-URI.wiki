@@ -6,7 +6,19 @@
 ```
 
 ##Remarks
-This class represents the hostname or IP address of the URL.
+This class represents the hostname or IP address of the URL. IP addresses can be in IPv6 or IPv6 format.
+
+###Subdomain ordering
+A internet domain name is read from right to left, with the leftmost name part being the zeroth subdomain (AKA, the top-level domain, or TLD) and then rightmost part being at SubDomainCount-1
+
+For example, the domain name `www.example.com` would be represented as:
+```vbnet
+SubDomain(0) = "com"     ' TLD
+SubDomain(1) = "example" ' domain name
+SubDomain(2) = "www"     ' subdomain
+```
+
+If the URL uses an IP address instead of a domain name then the address is stored entirely at `SubDomain(0)`
 
 ##Methods
 * [AppendSubdomain](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname.AppendSubdomain)
