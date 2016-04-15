@@ -7,3 +7,7 @@
 
 ##Remarks
 Then URL's Username, if any.
+
+##See also
+* [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).[Password](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Password)
+* [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).[Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Credentials)
