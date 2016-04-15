@@ -17,3 +17,8 @@ This class represents the username and/or password of the URL.
 ##Properties
 * [Password](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials.Password)
 * [Username](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials.Username)
+
+##See also
+* [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).[Username](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Username)
+* [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).[Password](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Password)
+* [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).[Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Credentials)
