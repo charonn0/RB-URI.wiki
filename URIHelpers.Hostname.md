@@ -9,7 +9,7 @@
 This class represents the hostname or IP address of the URL. IP addresses can be in IPv4 or IPv6 format. `file://` URLs do not include a host name or IP.
 
 ###Subdomain ordering
-A internet domain name is read from right to left, with the right-most name part being the zeroth subdomain (AKA, the top-level domain, or TLD) and the left-most part being at `SubDomainCount-1`.
+An Internet domain name is read from right to left, with the right-most name part being the zeroth subdomain (AKA, the top-level domain, or TLD) and the left-most part being at `SubDomainCount-1`.
 
 For example, the domain name `www.example.com` would be represented as:
 ```vbnet
