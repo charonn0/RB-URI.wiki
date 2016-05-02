@@ -6,7 +6,7 @@
 ```
 
 ##Remarks
-This class represents the hostname or IP address of the URL. IP addresses can be in IPv4 or IPv6 format.
+This class represents the hostname or IP address of the URL. IP addresses can be in IPv4 or IPv6 format. `file://` URLs do not include a host name or IP.
 
 ###Subdomain ordering
 A internet domain name is read from right to left, with the rightmost name part being the zeroth subdomain (AKA, the top-level domain, or TLD) and then leftmost part being at `SubDomainCount - 1`.
