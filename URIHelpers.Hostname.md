@@ -18,7 +18,13 @@ SubDomain(1) = "example" ' domain name
 SubDomain(2) = "www"     ' subdomain
 ```
 
-If the URL uses an IP address instead of a domain name then the address is stored entirely at `SubDomain(0)`
+If the URL uses an IP address instead of a domain name then the address is stored entirely at `SubDomain(0)`:
+
+```vbnet
+SubDomain(0) = "192.168.1.1"                                ' IPv4
+ ' OR
+SubDomain(0) = "[FEDC:BA98:7654:3210:FEDC:BA98:7654:3211]"  ' IPv6
+```
 
 ##Methods
 * [AppendSubdomain](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname.AppendSubdomain)
