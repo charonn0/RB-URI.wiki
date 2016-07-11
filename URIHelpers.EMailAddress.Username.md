@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-The local part of the e-mail address, typically but not necessarily as user name.
+The local part of the e-mail address, typically but not necessarily a user name.
