@@ -6,4 +6,4 @@
 ```
 
 ##Remarks
-This instance of the [Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname) class represents the URL's hostname or IP address.
+The network part of the e-mail address; the network [host](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname) that knows how to route messages to the user specified by the local part/username.
