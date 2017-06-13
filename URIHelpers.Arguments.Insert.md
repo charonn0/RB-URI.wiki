@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).Insert
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).Insert
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub Insert(Index As Integer, Name As String, Value As String)
 ```
 
-##Remarks
+## Remarks
 Inserts the argument at the specified index.

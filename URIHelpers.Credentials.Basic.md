@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials).Basic
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials).Basic
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Basic() As String
 ```
 
-##Remarks
+## Remarks
 Generates the HTTP basic authentication string for the username and password.

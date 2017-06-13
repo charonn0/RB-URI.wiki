@@ -1,14 +1,14 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).RemotePath
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class RemotePath
 ```
 
-##Remarks
+## Remarks
 This class represents the path part of the URL.
 
-##Methods
+## Methods
 * [Append](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.Append)
 * [Insert](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.Insert)
 * [Name](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.Name)
@@ -18,5 +18,5 @@ This class represents the path part of the URL.
 * [Remove](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.Remove)
 * [ToString](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.ToString)
 
-##Properties
+## Properties
 * [HasEndSlash](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath.HasEndSlash)

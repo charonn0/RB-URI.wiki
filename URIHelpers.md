@@ -1,15 +1,15 @@
 # URIHelpers
 
-##Module declaration
+## Module declaration
 ```vbnet
  Module URIHelpers
 ```
 
-##Remarks
+## Remarks
 
 Contains all methods, properties, classes, etc. relating to URI parsing.
 
-## Classes
+##  Classes
 
 * [Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments)
 * [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Credentials)
@@ -17,7 +17,7 @@ Contains all methods, properties, classes, etc. relating to URI parsing.
 * [RemotePath](https://github.com/charonn0/RB-URI/wiki/URIHelpers.RemotePath)
 * [URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI)
 
-## Methods
+##  Methods
 * [AuthenticateDigest](https://github.com/charonn0/RB-URI/wiki/URIHelpers.AuthenticateDigest)
 * [IsLiteral](https://github.com/charonn0/RB-URI/wiki/URIHelpers.IsLiteral)
 * [IsLiteralV4](https://github.com/charonn0/RB-URI/wiki/URIHelpers.IsLiteralV4)

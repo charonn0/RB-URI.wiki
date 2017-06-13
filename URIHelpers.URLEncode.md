@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).URLDecode
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).URLDecode
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function URLDecode(Data As MemoryBlock) As String
 ```
 
-##Remarks
+## Remarks
 Decodes the data using percent encoding.

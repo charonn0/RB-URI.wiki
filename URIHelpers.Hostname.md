@@ -1,14 +1,14 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).Hostname
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Hostname
 ```
 
-##Remarks
+## Remarks
 This class represents the hostname or IP address of the URL. IP addresses can be in IPv4 or IPv6 format. `file://` URLs do not include a host name or IP.
 
-###Subdomain ordering
+## #Subdomain ordering
 An Internet domain name is read from right to left, with the right-most name part being the zeroth subdomain (AKA, the top-level domain, or TLD) and the left-most part being at `SubDomainCount-1`.
 
 For example, the domain name `www.example.com` would be represented as:
@@ -26,7 +26,7 @@ SubDomain(0) = "192.168.1.1"                                ' IPv4
 SubDomain(0) = "[FEDC:BA98:7654:3210:FEDC:BA98:7654:3211]"  ' IPv6
 ```
 
-##Methods
+## Methods
 * [AppendSubdomain](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname.AppendSubdomain)
 * [InsertSubdomain](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname.InsertSubdomain)
 * [IsLiteral](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname.IsLiteral)

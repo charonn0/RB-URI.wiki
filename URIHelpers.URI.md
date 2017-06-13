@@ -1,18 +1,18 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).URI
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Global Class URI
 ```
 
-##Remarks
+## Remarks
 This class represents a URL.
 
-##Methods
+## Methods
 * [Operator_Compare](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Operator_Compare)
 * [Operator_Convert](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Operator_Convert)
 
-##Properties
+## Properties
 * [Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Arguments)
 * [Credentials](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Credentials)
 * [Fragment](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI.Fragment)

@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).Operator_Redim
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Arguments](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments).Operator_Redim
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub Operator_Redim(NewSize As Integer)
 ```
 
-##Remarks
+## Remarks
 Truncates the list of arguments to `NewSize`. This method cannot be used to enlarge the list, only shrink it. 

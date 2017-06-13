@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).InsertSubdomain
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).InsertSubdomain
 
-##Method Signature
+## Method Signature
 ```vbnet
  Sub InsertSubdomain(Index As Integer, SubName As String)
 ```
 
-##Remarks
+## Remarks
 Inserts a subdomain into the host at `Index`

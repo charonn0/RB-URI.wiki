@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).Operator_Compare
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).Operator_Compare
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function Operator_Compare(OtherHost As String) As Integer
 ```
 
-##Remarks
+## Remarks
 Compares two Hostnames for equivalence. 

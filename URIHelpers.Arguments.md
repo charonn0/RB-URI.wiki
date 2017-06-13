@@ -1,14 +1,14 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).Arguments
 
-##Class Declaration
+## Class Declaration
 ```vbnet
  Public Class Arguments
 ```
 
-##Remarks
+## Remarks
 This class represents an array of URL arguments, AKA the query string. 
 
-##Methods
+## Methods
 * [Append](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments.Append)
 * [Count](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments.Count)
 * [IndexOf](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments.IndexOf)
@@ -21,7 +21,7 @@ This class represents an array of URL arguments, AKA the query string.
 * [ToString](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments.ToString)
 * [Value](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Arguments.Value)
 
-##Example
+## Example
 ```vbnet
  Dim a As URIHelpers.Arguments = "ag1&arg2=2&arg3=hello, world!" 
  If a.Name(0) = "arg1" Then ' read the argument name at index=0

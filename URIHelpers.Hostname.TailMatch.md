@@ -1,11 +1,11 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).TailMatch
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).TailMatch
 
-##Method Signature
+## Method Signature
 ```vbnet 
  Function TailMatch(OtherHost As URIHelpers.Hostname, BinaryCompare As Boolean = True) As Boolean
 ```
 
-##Remarks
+## Remarks
 Returns `True` if `Self` and `OtherHost` end in the same subdomains. 
 
 This table lists the result of several example comparisons:

@@ -1,11 +1,11 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).SchemeToPort
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).SchemeToPort
 
-##Method Signature
+## Method Signature
 ```vbnet
  Protected Function SchemeToPort(Scheme As String) As Integer
 ```
 
-##Remarks
+## Remarks
 Returns the default port number for the specified scheme. For example:
 
 ```vbnet

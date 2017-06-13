@@ -1,9 +1,9 @@
-#[URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).IsLiteral
+# [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[Hostname](https://github.com/charonn0/RB-URI/wiki/URIHelpers.Hostname).IsLiteral
 
-##Method Signature
+## Method Signature
 ```vbnet
  Function IsLiteral() As Boolean
 ```
 
-##Remarks
+## Remarks
 Returns `True` if the hostname is an IP address (IPv4 or IPv6).

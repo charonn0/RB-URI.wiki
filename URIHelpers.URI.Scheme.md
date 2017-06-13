@@ -1,9 +1,9 @@
 # [URIHelpers](https://github.com/charonn0/RB-URI/wiki/URIHelpers).[URI](https://github.com/charonn0/RB-URI/wiki/URIHelpers.URI).Scheme
 
-##Property declaration
+## Property declaration
 ```vbnet
  Dim Scheme As String
 ```
 
-##Remarks
+## Remarks
 Then URL's scheme (AKA protocol)
